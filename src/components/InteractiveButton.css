@@ -1,0 +1,82 @@
+/* CONTENEDOR — elegante, profundo y moderno */
+.button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    padding: 56px 60px;
+    border-radius: 28px;
+
+    background: radial-gradient(circle at top left, rgba(255, 255, 255, 0.12), transparent 60%),
+        linear-gradient(145deg, #1e1b4b, #312e81);
+
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* BOTÓN — premium, sólido, poderoso */
+.interactive-btn {
+    position: relative;
+    padding: 20px 56px;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+
+    color: #ffffff;
+    background: linear-gradient(135deg, #6366f1, #a855f7);
+
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+
+    box-shadow: 0 18px 40px rgba(99, 102, 241, 0.55), inset 0 2px 0 rgba(255, 255, 255, 0.35);
+
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease, background 0.3s ease;
+}
+
+/* EFECTO DE LUZ DESLIZANTE */
+.interactive-btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+
+    background: linear-gradient(120deg, transparent 30%, rgba(255, 255, 255, 0.45), transparent 70%);
+
+    transform: translateX(-120%);
+    transition: transform 0.6s ease;
+}
+
+.interactive-btn:hover::before {
+    transform: translateX(120%);
+}
+
+/* HOVER */
+.interactive-btn:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 60px rgba(99, 102, 241, 0.75);
+}
+
+/* ACTIVE */
+.interactive-btn:active {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(99, 102, 241, 0.55);
+}
+
+/* FOCUS — profesional y accesible */
+.interactive-btn:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.45), 0 28px 60px rgba(99, 102, 241, 0.75);
+}
+
+/* CONTADOR — sobrio y corporativo */
+.counter {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    color: rgba(255, 255, 255, 0.85);
+}
