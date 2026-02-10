@@ -4,7 +4,7 @@ import "./InteractiveButton.css";
 export function InteractiveButton() {
     // 1. Importa y utiliza el Hook useState para declarar una variable de estado
     const mensajes = [
-        "🎉 ¡Presiónameeeee!",
+        "🎉 ¡Presiónameeeeeee!",
         "⚡ ¡Excelente clic!",
         "🚀 ¡Vamos por más!",
         "💪 ¡Sigue adelante!",
